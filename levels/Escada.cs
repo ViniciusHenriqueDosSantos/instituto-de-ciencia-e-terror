@@ -12,7 +12,6 @@ using System.Collections.Generic;
 // Obstáculos por lance (tabela Lances, abaixo): barricada (1 tiro do Rifle do Silêncio), degrau quebrado, lance pela metade,
 // lâmpada caindo do teto e extintor rolando. Perto do buraco a tela treme, o barulho sobe e a borda fica vermelha.
 // A porta do 4º andar só aparece quando você chega lá.
-// Peças em levels/escada.tscn (gerada por tools/levelgen/gen_escada.py).
 public partial class Escada : LevelBase
 {
 	[Export] public Door PortaSaida;

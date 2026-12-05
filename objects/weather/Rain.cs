@@ -1,7 +1,7 @@
 using Godot;
 
 // Chuva da fase: riscos e respingos (rain.gdshader), o som da chuva e os relâmpagos com trovão.
-// A máscara (1 pixel por tile, gerada pelo tools/levelgen) diz onde chove; dentro das salas não chove,
+// A máscara (1 pixel por tile) diz onde chove; dentro das salas não chove,
 // o som fica abafado (filtro passa-baixa no bus "Chuva") e o relâmpago clareia menos.
 public partial class Rain : Node2D
 {

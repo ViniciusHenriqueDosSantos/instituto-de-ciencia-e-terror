@@ -1,7 +1,6 @@
 using Godot;
 
 // Cores da paleta do jogo para a interface (legendas, menus, quadro de comandos).
-// Espelham tools/art/palette.py (o nome de lá está no comentário de cada uma).
 public static class Palette
 {
 	public static readonly Color Ink = new(0.11f, 0.10f, 0.13f);          // ink 1c1a22
