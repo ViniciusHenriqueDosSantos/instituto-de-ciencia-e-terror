@@ -5,11 +5,11 @@ Jogo de ação e tiro top-down feito em **Godot 4.7.2 (.NET / C#)** para a disci
 2061. A IA chamada S.I.A. fechou as faculdades. Você volta ao campus abandonado, cheio de fantasmas de alunos que nunca se formaram, para buscar o seu diploma.
 
 > Estado atual: **jogo completo, do começo ao fim**, com pixel art nas três fases.
-> - Abertura: letreiro no espaço com fanfarra original (`tools/audio/gen_intro.py`).
-> - Menu (logotipo em `tools/art/logo.py`): Jogar → tela NOVO JOGO com o personagem (Téo ou Lia) e a dificuldade (Fácil / Médio / Difícil; Médio = valores originais, ajustes em `GameState`).
+> - Abertura: letreiro no espaço com fanfarra original.
+> - Menu: Jogar → tela NOVO JOGO com o personagem (Téo ou Lia) e a dificuldade (Fácil / Médio / Difícil; Médio = valores originais, ajustes em `GameState`).
 > - Fase 1: Entrada (quadro de comandos na tela) → Portaria → RU (40 s; micro-ondas brilha quando você pega a marmita) → Cantina (Tia da Cantina; o sofá cinza serve de cobertura) → Elevador.
 > - Fase 2: Biblioteca fechada → Achados e Perdidos → Hall das Caronas (ondas + o Zelador, que solta a chave) → armário dos Achados (tarefa 2D estilo Among Us: girar o cadeado com a combinação do post-it e puxar a alavanca: o livro) → devolução → Bibliotecária (ouve tudo, enxerga só pela lanterna: atraia ela com o rádio, o despertador ou a campainha até a frente de uma estante, derrube a estante nela com E e atire enquanto ela está tonta; acordada, ela bloqueia e desvia dos tiros) → Rifle do Silêncio → escada desabando atrás de você (8 lances do térreo ao 4º andar, com giro de câmera a cada lance; barricadas, degraus quebrados, lâmpadas caindo e extintores rolando).
-> - Arte: a **Fase 1 já tem pixel art** baseada no campus de verdade (tour 360° da UNIFESP SJC), à noite e abandonada, com lanterna e luzes piscando. Veja `tools/art/README.md`.
+> - Arte: a **Fase 1 já tem pixel art** baseada no campus de verdade (tour 360° da UNIFESP SJC), à noite e abandonada, com lanterna e luzes piscando.
 > - Fase 3 (4º andar, laboratórios, atalho F4): porta de vidro (no pé do corredor de vidro) da área final com senha → câmeras apitam, alarme e fantasmas no corredor, laboratórios destrancam → laboratórios seguros: fiação e distribuidor (Lab 1) e computador com login (aluno/unifesp) e o site da universidade (Lab 2) → senha (sorteada a cada partida) abre a porta e some com os fantasmas. Depois, o auditório (área restrita, porta com E) em 3D, com o diploma no palco e a S.I.A. no telão, que puxa você para o Pac-Man final.
 
 ---
@@ -93,15 +93,8 @@ objects/                uma pasta por objeto do jogo
   main_menu/            menu principal e telas de Novo jogo, Controles e Opções (MenuUi: peças de interface)
   common/               Palette (cores da interface) e materiais compartilhados
   night/                noite: luzes que piscam e a camada de tela (vinheta, granulado, neblina)
-tools/levelgen/         geradores das plantas (Python). As cenas levels/*.tscn são geradas por eles;
-                        mudanças de planta grandes ficam mais fáceis editando o gerador e rodando de novo
-tools/audio/music.py    gera as músicas (sounds/music: uma por parte do jogo, a lista está em objects/music/Music.cs, que troca a faixa sozinho)
-tools/audio/gen_intro.py  gera a fanfarra da abertura (sounds/intro/abertura.ogg)
-tools/audio/sfx.py      gera alguns efeitos (tiro do Rifle do Silêncio, rádio, despertador, campainha)
-tools/art/              geradores da pixel art (Python). Rode build_all.py para regenerar tudo (ver tools/art/README.md)
-tools/capture/          fotos automáticas de uma fase rodando (para revisar a arte)
 tilesets/               peças de chão e parede (fase1_tileset, usado nas três fases)
-sprites/                imagens (geradas por tools/art; 1 pixel da arte = 4 pixels do jogo)
+sprites/                imagens (1 pixel da arte = 4 pixels do jogo)
   tiles/ props/ characters/ items/ weapons/ fx/ objects/
 fonts/                  fontes (Pixelify Sans, Press Start 2P e Inter, licença OFL)
 ```

@@ -1,6 +1,6 @@
 using Godot;
 
-// Roteiro da Fase 3 (4º andar: laboratórios). As peças ficam em levels/fase_3.tscn (gerada por tools/levelgen/gen_fase3.py).
+// Roteiro da Fase 3 (4º andar: laboratórios). As peças ficam em levels/fase_3.tscn.
 //
 // Até entrar na área final (MVPs 5a, 5b e 5c):
 //   1. O jogador chega pela escada (embaixo). Uma seta aponta para a senha da porta, no alto do corredor.

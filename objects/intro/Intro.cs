@@ -26,7 +26,7 @@ public partial class Intro : Control
 		tween.TweenCallback(Callable.From(StartCrawl));
 	}
 
-	// A música (fanfarra original, tools/audio/gen_intro.py) entra junto com o letreiro, como no cinema.
+	// A música entra junto com o letreiro, como no cinema.
 	private void StartCrawl()
 	{
 		if (finished) return;   // o jogador pulou a abertura antes do letreiro

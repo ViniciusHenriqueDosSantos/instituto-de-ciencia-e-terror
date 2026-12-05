@@ -1,7 +1,6 @@
 using Godot;
 
-// Música de fundo do jogo inteiro (autoload "Music", sempre presente). As faixas ficam em sounds/music/
-// e são geradas por tools/audio/music.py:
+// Música de fundo do jogo inteiro (autoload "Music", sempre presente). As faixas ficam em sounds/music/:
 //   tema     intro, menu, final e o auditório (cutscenes)
 //   explorar andando pelas fases
 //   luta       ondas de fantasmas, chefes e a escada desabando
